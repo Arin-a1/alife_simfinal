@@ -8,9 +8,9 @@ BACKGROUND_COLOR = (20, 30, 40)  # Dark blueish night sky
 
 # L-System Trees
 TREE_COUNT = 15
-TREE_MIN_DISTANCE = 150  # Minimum distance between trees
-TREE_GROWTH_SPEED = 0.1  # How fast trees grow (0-1)
-GROUND_Y = HEIGHT - 100   # Ground level
+TREE_MIN_DISTANCE = 150  
+TREE_GROWTH_SPEED = 0.1  
+GROUND_Y = HEIGHT - 100   
 
 # Boids
 BOID_COUNT = 30

@@ -8,7 +8,6 @@ from config import BOID_SIZE, FOOD_VALUE, MUTATION_RATE, ELITISM
 from utils import distance, clamp
 
 class Boid:
-    """Individual bird with neural network control"""
     
     def __init__(self, x, y, genome=None):
         self.pos = np.array([float(x), float(y)], dtype=float)
@@ -430,10 +429,8 @@ class BoidPopulation:
             # Crossover
             child_genome = self._crossover(parent1.genome, parent2.genome)
             
-            # Mutation
             child_genome = self._mutate(child_genome)
             
-            # Create child
             x = random.randint(100, WIDTH - 100)
             y = random.randint(100, GROUND_Y - 100)
             new_boids.append(Boid(x, y, child_genome))
